@@ -34,6 +34,7 @@ class Game:
         # Pass events to player for input handling
         if self.state == "playing":
             self.player.handle_event(event)
+            self.player.handle_movement(pygame.key.get_pressed())
     
     def update(self, dt):
         """Update game state"""

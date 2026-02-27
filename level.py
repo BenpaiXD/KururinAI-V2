@@ -130,16 +130,7 @@ class Level:
     
     def check_collision(self, player):
         """Check if player's stick collides with any walls"""
-        end1, end2 = player.get_stick_endpoints()
         
-        # Check collision with each wall
-        for wall in self.walls:
-            if wall.check_line_collision(end1, end2):
-                return True
-            if wall.check_line_collision((player.x, player.y), end1):
-                return True
-            if wall.check_line_collision((player.x, player.y), end2):
-                return True
         
         return False
     
